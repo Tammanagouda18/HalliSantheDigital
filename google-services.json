@@ -1,0 +1,35 @@
+{
+  "project_info": {
+    "project_number": "75972017581",
+    "project_id": "halli-santhe-digital-4673b",
+    "storage_bucket": "halli-santhe-digital-4673b.firebasestorage.app",
+    "firebase_url": "https://halli-santhe-digital-4673b.firebaseio.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75972017581:android:0dd925de506b0a56fdf524",
+        "android_client_info": {
+          "package_name": "com.hallisanthe.digital"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "75972017581-dummy.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy0o0amxLNIlma11JZ4Df1iKKOq98WRLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
